@@ -58,7 +58,7 @@ RUSTFLAGS="-C target-cpu=native" cargo build --release
 
 **Windows (PowerShell):**
 ```powershell
-\$env:RUSTFLAGS="-C target-cpu=native"
+$env:RUSTFLAGS="-C target-cpu=native"
 cargo build --release
 ```
 
